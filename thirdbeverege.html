@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>check</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* General body styling */
+body {
+  background-color: #eaeaea; /* Light grey background */
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Header styling */
+header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow for header */
+  width: calc(100% - 220px); /* Adjust width to account for sidebar */
+  margin-left: 120px; /* Leave space for the sidebar */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+header h2 {
+  margin: 10px 0 0;
+  font-size: 22px;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 200px;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2); /* Soft shadow for sidebar */
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  background-color: #9c27b0; /* Slightly darker purple on hover */
+}
+
+/* Link styling */
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content styling */
+.main-content {
+  margin-left: 220px; /* Adjust margin to account for the sidebar */
+  padding: 20px;
+  width: calc(100% - 220px);
+}
+
+/* Container for the image */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #ffffff; /* White background for contrast */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+th {
+  background: linear-gradient(135deg, #ab47bc, #d1a3e0); /* Gradient for table header */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ab47bc; /* Medium purple borders */
+}
+
+/* Row colors */
+.rows:nth-child(even) {
+  background-color: #f4f4f4; /* Light grey for even rows */
+}
+
+.rows:nth-child(odd) {
+  background-color: #ffffff; /* White for odd rows */
+}
+
+/* Box design for advantages */
+.advantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Box design for disadvantages */
+.disadvantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background-color: #ffffff; /* White background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Styling for recommendation and additional info */
+.info-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: center;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Title styling above the boxes */
+.box-title {
+  color: #ab47bc; /* Medium purple color */
+  text-align: center; /* Center align text */
+  font-size: 24px; /* Adjust font size as needed */
+  margin: 0 0 10px; /* Margin for spacing */
+}
+
+/* Button styling */
+button {
+  background: #ab47bc; /* Medium purple */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 20px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 30px; /* Rounded button */
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+button:hover {
+  background: #9c27b0; /* Slightly darker purple on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+
+/* Enhanced hover effects on table rows */
+.rows:hover {
+  background-color: #f3e5f5; /* Light purple on hover */
+  transition: background 0.3s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Navigation</h2></br>
+  <ul>
+    <li><a href="first.html">Home</a></li>
+<p></p>
+    <li>About</li>
+<p></p>
+    <li>Nutrition Facts</li>
+<p></p>
+    <li>Advantages</li>
+<p></p>
+    <li>Disadvantages</li>
+<p></p>
+    <li>Recommended Daily Limit</li>
+<p></p>
+    <li>Additional Info</li>
+<br/>
+  </ul>
+</div>
+
+<!-- Main content -->
+<div class="main-content">
+
+  <!-- Header -->
+  <header>
+    <h1>NUTRITIONAL INFO</h1>
+    <h2>Your Beverage Contains The Following Nutrients</h2>
+  </header><br/>
+
+  <!-- Container for the image -->
+  <div class="container">
+    <img src="https://wallpapercave.com/wp/wp7137238.jpg" width="300" height="200" />
+  </div>
+
+  <!-- Table with nutritional info -->
+  <table>
+    <tr>
+      <th>Nutrient</th>
+      <th>Amount</th>
+    </tr>
+    <tr class="rows">
+      <td>Energy</td>
+      <td>200-300kcal</td>
+    </tr>
+    <tr class="rows">
+      <td>Proteins</td>
+      <td>1-8g</td>
+    </tr>
+    <tr class="rows">
+      <td>Vitamins</td>
+      <td>vitamin C,B,D</td>
+    </tr>
+    <tr class="rows">
+      <td>Minerals</td>
+      <td>potasium,calcium,magnesium</td>
+    </tr>
+    <tr class="rows">
+      <td>Carbohydrates</td>
+      <td>20-60g</td>
+    </tr>
+    <tr class="rows">
+      <td>Fats</td>
+      <td>5-10g</td>
+    </tr>
+    <tr class="rows">
+      <td>Additives</td>
+      <td>preservatives,flavor enhancers,colorings,sweeters,caffeine</td>
+    </tr>
+  </table>
+
+  <!-- Unique boxes for advantages, disadvantages, etc. -->
+  <h2 class="box-title">Advantages</h2>
+  <div class="advantage-box">
+    <ul>
+Hydration: Water and water-based drinks help keep the body hydrated, which is essential for all bodily functions.Nutrient Intake: Some beverages, such as milk, smoothies, and fresh juices, provide essential vitamins and minerals like calcium, potassium, and vitamin C.Convenience: Many beverages are easy and quick to consume, offering an easy way to incorporate nutrients, especially with fortified or nutrient-rich drinks like smoothies and protein shakes.Energy Boost: Caffeinated beverages like coffee and tea can improve focus and energy levels. Sports drinks can replenish electrolytes during and after intense physical activity.   
+ </ul>
+  </div>
+
+  <h2 class="box-title">Disadvantages</h2>
+  <div class="disadvantage-box">
+    <ul>
+High in Sugars: Many popular beverages (soda, sweetened iced tea, energy drinks) are high in sugars, which can lead to weight gain, diabetes, and dental issues.Empty Calories: Sugary beverages provide calories without substantial nutrients, contributing to obesity and poor nutrition.Additives: Some beverages contain artificial sweeteners, flavorings, and preservatives, which may have potential long-term health risks if consumed in excess.Dehydration Risk: Caffeinated and alcoholic drinks act as diuretics, leading to dehydration if consumed in excess without proper water intake.        </ul>
+  </div>
+
+  <h2 class="box-title">Recommended Daily Limit</h2>
+  <div class="info-box">
+Water: It’s recommended to consume 8-10 cups (2-2.5 liters) of water per day, depending on individual needs and activity levels.Sugary Beverages: Limit sugary beverages (soda, sweetened juices, energy drinks) to less than 1 serving per day, or preferably, avoid them entirely.Caffeine: The recommended daily caffeine intake is up to 400 mg (about 4 cups of brewed coffee). Pregnant women should limit caffeine to 200 mg/day.Milk/Alternatives: 1-2 servings of dairy or fortified plant-based milk per day to meet calcium and vitamin D needs.Alcohol: Limit alcohol to 1 drink per day for women and 2 drinks per day for men, or avoid it altogether for optimal health.       </div>
+<h2 class="box-title">Additional Info</h2>
+  <div class="info-box">
+Hydration: Water remains the best choice for hydration. Adding fruits (like lemon, cucumber) or herbs (mint) to water can enhance flavor without adding calories.Healthier Options: Choose unsweetened versions of beverages like tea, coffee, or plant-based milks. For smoothies, opt for fresh or frozen fruits and vegetables and avoid adding sugar or syrups.Natural Sweeteners: If sweetness is desired, use natural sweeteners like honey, agave syrup, or stevia in moderation instead of processed sugars or artificial sweeteners.Alcoholic Beverages: Alcohol can have harmful effects when consumed in excess, including liver damage, increased cancer risk, and impaired cognitive function. Opt for alcohol-free or low-alcohol alternatives where possible.Mindful Consumption: Beverages, especially high-calorie or sugary ones, should be consumed mindfully to avoid overconsumption of sugar and calories, which can lead to weight gain and health issues. </div>

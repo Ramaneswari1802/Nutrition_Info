@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Seafood</title>
+<style>
+/* General page styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f3e6ff; /* Light purple background */
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 250px;
+  height: 100vh; /* Full height */
+  padding-top: 20px;
+  position: fixed; /* Sidebar stays fixed */
+  left: 0;
+  top: 0;
+  box-shadow: 3px 0 10px rgba(171, 71, 188, 0.3);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar ul li:hover {
+  background-color: #6a0dad;
+  cursor: pointer;
+}
+
+.sidebar ul li img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+/* Content area (main section) */
+.main-content {
+  margin-left: 250px; /* Push content next to sidebar */
+  padding: 20px;
+  flex-grow: 1;
+}
+
+/* Header styling */
+.header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.header p {
+  font-size: 18px;
+  margin: 5px 0;
+  color: white; /* Lighter text for the header */
+}
+
+/* Center the main heading */
+h1 {
+  text-align: center;
+  color: #ab47bc; /* Medium purple */
+  font-size: 36px;
+  margin-top: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Center the image and reduce space */
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 6px 12px rgba(171, 71, 188, 0.5); /* Purple shadow */
+  transition: transform 0.3s ease; /* Hover effect */
+}
+
+.center:hover {
+  transform: scale(1.05); /* Zoom effect on hover */
+}
+
+/* Form container centering */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #e6dbff; /* Light purple form background */
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(171, 71, 188, 0.3); /* Purple shadow */
+  margin: 20px auto;
+  width: 50%;
+}
+
+/* Subheading inside form */
+h2 {
+  color: #ab47bc; /* Medium purple */
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Dropdown styling */
+select {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #ab47bc; /* Medium purple border */
+  background-color: #f3e6ff;
+  color: #ab47bc;
+  margin-bottom: 20px;
+}
+
+select:hover {
+  border-color: #ab47bc; /* Border color on hover */
+  background-color: #e6dbff; /* Slightly darker purple on hover */
+}
+
+/* Submit button with thicker color, gradient, and design */
+input[type="button"] {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #ab47bc, #6a0dad); /* Gradient for the button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 10px rgba(171, 71, 188, 0.4); /* Thicker purple shadow */
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+input[type="button"]:hover {
+  background: linear-gradient(135deg, #6a0dad, #ab47bc); /* Reverse gradient on hover */
+  box-shadow: 0 8px 15px rgba(171, 71, 188, 0.6); /* Stronger shadow on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar with seafood-themed icons -->
+<div class="sidebar">
+  <h2 style="color:white">Seafood Menu</h2>
+  <ul>
+    <li><img src="https://img.icons8.com/color/48/shrimp.png" alt="Shrimp"> Shrimp</li>
+    <li><img src="https://img.icons8.com/color/48/crab.png" alt="Crab"> Crab</li>
+    <li><img src="https://img.icons8.com/color/48/lobster.png" alt="Lobster"> Lobster</li>
+    <li><img src="https://img.icons8.com/color/48/fish.png" alt="Fish"> Fish</li>
+    <li><img src="https://img.icons8.com/color/48/squid.png" alt="Squid"> Squid</li>
+    <li><img src="https://img.icons8.com/color/48/octopus.png" alt="Octopus"> Octopus</li>
+    <li><img src="https://img.icons8.com/color/48/oyster.png" alt="Oyster"> Oyster</li>
+    <li><img src="https://img.icons8.com/color/48/mussel.png" alt="Mussel"> Mussel</li>
+    <li><img src="https://img.icons8.com/color/48/clams.png" alt="Clams"> Clams</li>
+    <li><img src="https://img.icons8.com/color/48/scallop.png" alt="Scallop"> Scallop</li>
+  </ul>
+</div>
+
+<!-- Main content area -->
+<div class="main-content">
+  <div class="header">
+    <h1 style="color:white">Seafood World</h1>
+    <p>Explore and choose your seafood to know more</p>
+  </div>
+
+  <h1>SEAFOOD</h1>
+  <img src="https://wallpapercave.com/wp/wp1912368.jpg" class="center" height=300 width=400/>
+
+  <div class="form-container">
+    <h2>Select a Seafood Option</h2>
+    <form>
+      <select name="dropdown">
+        <option value="select">Select</option>
+        <option value="shrimp">Shrimp</option>
+        <option value="crab">Crab</option>
+        <option value="lobster">Lobster</option>
+        <option value="fish">Fish</option>
+        <option value="squid">Squid</option>
+        <option value="octopus">Octopus</option>
+        <option value="oyster">Oyster</option>
+        <option value="mussel">Mussel</option>
+        <option value="clams">Clams</option>
+        <option value="scallop">Scallop</option>
+      </select>
+      <p></p>
+      <a href="thirdseafood.html">
+        <input type="button" name="submit" value="Submit"/>
+      </a>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

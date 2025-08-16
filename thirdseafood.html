@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>check</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* General body styling */
+body {
+  background-color: #eaeaea; /* Light grey background */
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Header styling */
+header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow for header */
+  width: calc(100% - 220px); /* Adjust width to account for sidebar */
+  margin-left: 120px; /* Leave space for the sidebar */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+header h2 {
+  margin: 10px 0 0;
+  font-size: 22px;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 200px;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2); /* Soft shadow for sidebar */
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  background-color: #9c27b0; /* Slightly darker purple on hover */
+}
+
+/* Link styling */
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content styling */
+.main-content {
+  margin-left: 220px; /* Adjust margin to account for the sidebar */
+  padding: 20px;
+  width: calc(100% - 220px);
+}
+
+/* Container for the image */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #ffffff; /* White background for contrast */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+th {
+  background: linear-gradient(135deg, #ab47bc, #d1a3e0); /* Gradient for table header */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ab47bc; /* Medium purple borders */
+}
+
+/* Row colors */
+.rows:nth-child(even) {
+  background-color: #f4f4f4; /* Light grey for even rows */
+}
+
+.rows:nth-child(odd) {
+  background-color: #ffffff; /* White for odd rows */
+}
+
+/* Box design for advantages */
+.advantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Box design for disadvantages */
+.disadvantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background-color: #ffffff; /* White background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Styling for recommendation and additional info */
+.info-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: center;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Title styling above the boxes */
+.box-title {
+  color: #ab47bc; /* Medium purple color */
+  text-align: center; /* Center align text */
+  font-size: 24px; /* Adjust font size as needed */
+  margin: 0 0 10px; /* Margin for spacing */
+}
+
+/* Button styling */
+button {
+  background: #ab47bc; /* Medium purple */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 20px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 30px; /* Rounded button */
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+button:hover {
+  background: #9c27b0; /* Slightly darker purple on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+
+/* Enhanced hover effects on table rows */
+.rows:hover {
+  background-color: #f3e5f5; /* Light purple on hover */
+  transition: background 0.3s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Navigation</h2></br>
+  <ul>
+    <li><a href="first.html">Home</a></li>
+<p></p>
+    <li>About</li>
+<p></p>
+    <li>Nutrition Facts</li>
+<p></p>
+    <li>Advantages</li>
+<p></p>
+    <li>Disadvantages</li>
+<p></p>
+    <li>Recommended Daily Limit</li>
+<p></p>
+    <li>Additional Info</li>
+<br/>
+  </ul>
+</div>
+
+<!-- Main content -->
+<div class="main-content">
+
+  <!-- Header -->
+  <header>
+    <h1>NUTRITIONAL INFO</h1>
+    <h2>Your Sea Food Contains The Following Nutrients</h2>
+  </header><br/>
+
+  <!-- Container for the image -->
+  <div class="container">
+    <img src="https://wallpapercave.com/wp/wp1912368.jpg" width="300" height="200" />
+  </div>
+
+  <!-- Table with nutritional info -->
+  <table>
+    <tr>
+      <th>Nutrient</th>
+      <th>Amount</th>
+    </tr>
+    <tr class="rows">
+      <td>Energy</td>
+      <td>100-150kcal</td>
+    </tr>
+    <tr class="rows">
+      <td>Proteins</td>
+      <td>15-22g</td>
+    </tr>
+    <tr class="rows">
+      <td>Vitamins</td>
+      <td>vitamin D,B,B12,A,E</td>
+    </tr>
+    <tr class="rows">
+      <td>Minerals</td>
+      <td>zinc,iodine,selenium,iron,calcium</td>
+    </tr>
+    <tr class="rows">
+      <td>Carbohydrates</td>
+      <td>none</td>
+    </tr>
+    <tr class="rows">
+      <td>Fats</td>
+      <td>omega-3 Fatty acids,cholesterol,saturated Fats</td>
+    </tr>
+    <tr class="rows">
+      <td>Additives</td>
+      <td>preservatives,flavor enhancers,Mercury</td>
+    </tr>
+  </table>
+
+  <!-- Unique boxes for advantages, disadvantages, etc. -->
+  <h2 class="box-title">Advantages</h2>
+  <div class="advantage-box">
+    <ul>
+High-Quality Protein: Seafood provides all the essential amino acids, making it a complete protein, ideal for muscle growth, tissue repair, and overall health.Heart Health: Omega-3 fatty acids, especially from fatty fish, can reduce the risk of heart disease by lowering blood pressure, reducing inflammation, and improving cholesterol levels.Brain Function: Omega-3s, particularly DHA, are crucial for brain development and may reduce the risk of cognitive decline as you age.Low in Saturated Fat: Seafood is generally lower in unhealthy fats, making it a heart-healthy choice compared to red meats.Eye Health: The omega-3s in fish, along with the presence of vitamin A, can promote eye health and reduce the risk of age-related macular degeneration.Rich in Essential Minerals: Seafood provides iodine, selenium, and other minerals that are critical for metabolic and immune functions.Weight Management: Seafood is nutrient-dense but relatively low in calories, making it a good choice for weight control while providing satiety </ul>
+  </div>
+
+  <h2 class="box-title">Disadvantages</h2>
+  <div class="disadvantage-box">
+    <ul>
+Mercury Contamination: Certain large, predatory fish (like swordfish, king mackerel, and tuna) can contain high levels of mercury, which can be harmful, especially for pregnant women and young children.Allergies: Seafood, particularly shellfish, is a common allergen and can cause severe allergic reactions in some individuals.Sustainability Issues: Overfishing and harmful fishing practices can deplete seafood populations and damage marine ecosystems.High Sodium in Processed Seafood: Smoked, canned, or salted fish (like smoked salmon or canned tuna) can be high in sodium, which may contribute to high blood pressure if consumed in excess.Cholesterol in Shellfish: While not harmful for most people, those with specific dietary restrictions or concerns about cholesterol may need to moderate their intake of shellfish.</ul>
+  </div>
+
+  <h2 class="box-title">Recommended Daily Limit</h2>
+  <div class="info-box">
+General Recommendation: It is recommended to consume at least 2 servings of fish per week, with one of those being a fatty fish rich in omega-3s, like salmon or mackerel. Each serving should be about 3.5 ounces (100 grams).Pregnant Women and Children: Due to mercury concerns, they should avoid high-mercury fish and limit seafood consumption to 2-3 servings per week.Shellfish: While shellfish like shrimp, lobster, and clams can be part of a healthy diet, it is advisable to consume them in moderation, particularly for those watching their cholesterol.       </div>
+<h2 class="box-title">Additional Info</h2>
+  <div class="info-box">
+Sustainable Seafood: When choosing seafood, opt for sustainable options that are responsibly sourced. Look for certifications like the Marine Stewardship Council (MSC) label, which indicates that the seafood is harvested in a way that maintains healthy fish populations and ecosystems.Omega-3 Supplements: For individuals who do not eat fish, omega-3 supplements made from fish oil or algae can provide similar health benefits.Fresh vs. Processed: Fresh seafood is preferable to processed options, which may contain higher levels of sodium and additives. Frozen seafood can be just as nutritious as fresh, provided it is minimally processed.Cooking Methods: Healthier cooking methods include grilling, baking, steaming, or broiling. Frying seafood or adding heavy sauces can increase the calorie and fat content significantly.Mercury and Contaminants: Limit the consumption of high-mercury fish like shark, swordfish, and king mackerel. Instead, opt for low-mercury choices like salmon, tilapia, and sardines. Pregnant women, nursing mothers, and children should be especially cautious about mercury intake. </div>

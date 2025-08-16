@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>check</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* General body styling */
+body {
+  background-color: #eaeaea; /* Light grey background */
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Header styling */
+header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow for header */
+  width: calc(100% - 220px); /* Adjust width to account for sidebar */
+  margin-left: 120px; /* Leave space for the sidebar */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+header h2 {
+  margin: 10px 0 0;
+  font-size: 22px;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 200px;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2); /* Soft shadow for sidebar */
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  background-color: #9c27b0; /* Slightly darker purple on hover */
+}
+
+/* Link styling */
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content styling */
+.main-content {
+  margin-left: 220px; /* Adjust margin to account for the sidebar */
+  padding: 20px;
+  width: calc(100% - 220px);
+}
+
+/* Container for the image */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #ffffff; /* White background for contrast */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+th {
+  background: linear-gradient(135deg, #ab47bc, #d1a3e0); /* Gradient for table header */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ab47bc; /* Medium purple borders */
+}
+
+/* Row colors */
+.rows:nth-child(even) {
+  background-color: #f4f4f4; /* Light grey for even rows */
+}
+
+.rows:nth-child(odd) {
+  background-color: #ffffff; /* White for odd rows */
+}
+
+/* Box design for advantages */
+.advantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Box design for disadvantages */
+.disadvantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background-color: #ffffff; /* White background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Styling for recommendation and additional info */
+.info-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: center;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Title styling above the boxes */
+.box-title {
+  color: #ab47bc; /* Medium purple color */
+  text-align: center; /* Center align text */
+  font-size: 24px; /* Adjust font size as needed */
+  margin: 0 0 10px; /* Margin for spacing */
+}
+
+/* Button styling */
+button {
+  background: #ab47bc; /* Medium purple */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 20px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 30px; /* Rounded button */
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+button:hover {
+  background: #9c27b0; /* Slightly darker purple on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+
+/* Enhanced hover effects on table rows */
+.rows:hover {
+  background-color: #f3e5f5; /* Light purple on hover */
+  transition: background 0.3s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Navigation</h2></br>
+  <ul>
+    <li><a href="first.html">Home</a></li>
+<p></p>
+    <li>About</li>
+<p></p>
+    <li>Nutrition Facts</li>
+<p></p>
+    <li>Advantages</li>
+<p></p>
+    <li>Disadvantages</li>
+<p></p>
+    <li>Recommended Daily Limit</li>
+<p></p>
+    <li>Additional Info</li>
+<br/>
+  </ul>
+</div>
+
+<!-- Main content -->
+<div class="main-content">
+
+  <!-- Header -->
+  <header>
+    <h1>NUTRITIONAL INFO</h1>
+    <h2>Your Grains and Cereal Contains The Following Nutrients</h2>
+  </header><br/>
+
+  <!-- Container for the image -->
+  <div class="container">
+    <img src="https://thumbs.dreamstime.com/z/bowls-various-cereals-kinds-natural-grains-different-types-groats-black-background-healthy-nutrition-food-180844083.jpg" width="300" height="200" />
+  </div>
+
+  <!-- Table with nutritional info -->
+  <table>
+    <tr>
+      <th>Nutrient</th>
+      <th>Amount</th>
+    </tr>
+    <tr class="rows">
+      <td>Energy</td>
+      <td>150-200kcal</td>
+    </tr>
+    <tr class="rows">
+      <td>Proteins</td>
+      <td>3-7g</td>
+    </tr>
+    <tr class="rows">
+      <td>Vitamins</td>
+      <td>vitamin B1,B3,B9,B2,E,A,B12,D</td>
+    </tr>
+    <tr class="rows">
+      <td>Minerals</td>
+      <td>iron,selenium,zinc,calcium,magnesium</td>
+    </tr>
+    <tr class="rows">
+      <td>Carbohydrates</td>
+      <td>1-3g</td>
+    </tr>
+    <tr class="rows">
+      <td>Fats</td>
+      <td>5-10g</td>
+    </tr>
+    <tr class="rows">
+      <td>Additives</td>
+      <td>preservatives,flavor enhancers,added sugars,salt</td>
+    </tr>
+  </table>
+
+  <!-- Unique boxes for advantages, disadvantages, etc. -->
+  <h2 class="box-title">Advantages</h2>
+  <div class="advantage-box">
+    <ul>
+Energy Source: Grains provide a steady source of energy due to their high carbohydrate content, which is essential for brain and muscle function.Nutrient-Rich: Whole grains are rich in vitamins, minerals, and fiber that support overall health, including cardiovascular health, digestion, and metabolic function.Weight Management: High-fiber grains can promote feelings of fullness and prevent overeating, which may help with weight management.Gut Health: Whole grains contain prebiotic fibers that feed beneficial gut bacteria, promoting digestive health and improving bowel regularity.Heart Health: Whole grains are associated with lower cholesterol levels, reduced risk of heart disease, and better blood pressure control. </ul>
+  </div>
+
+  <h2 class="box-title">Disadvantages</h2>
+  <div class="disadvantage-box">
+    <ul>
+Refined Grains: Processed and refined grains (white bread, white rice, pastries) lose most of their fiber, vitamins, and minerals during processing, providing mainly empty calories that can contribute to weight gain and metabolic issues.Gluten Sensitivity: Some grains, like wheat, rye, and barley, contain gluten, which can trigger reactions in people with celiac disease or gluten intolerance.Added Sugars: Many commercial cereals, particularly breakfast cereals marketed to children, contain large amounts of added sugar, contributing to increased risk of obesity, diabetes, and tooth decay.Phytic Acid: Grains contain phytic acid, which can interfere with the absorption of minerals like iron and zinc. However, this is generally not a problem in a well-balanced diet.</ul>
+  </div>
+
+  <h2 class="box-title">Recommended Daily Limit</h2>
+  <div class="info-box">
+Grain Servings: The recommended intake is 6-8 servings of grains per day for adults, depending on individual energy needs. At least half of these servings should come from whole grains (e.g., brown rice, whole-wheat bread, oats, quinoa).One serving equals:1 slice of bread1/2 cup of cooked rice, pasta, or cereal1 ounce of dry cerealFiber Intake: Aim for at least 25-30 grams of fiber per day, preferably from whole grains, fruits, vegetables, and legumes.Sugar: Limit added sugars in cereals to less than 5 grams per serving.       </div>
+<h2 class="box-title">Additional Info</h2>
+  <div class="info-box">
+Whole Grains vs. Refined Grains:Whole grains contain all three parts of the grain: the bran, germ, and endosperm. They provide more fiber, protein, vitamins, and minerals.Refined grains are processed to remove the bran and germ, which strips them of fiber and nutrients. This is why refined grains are often fortified with vitamins and minerals, but they still lack fiber.Popular Whole Grains:Brown Rice: A good source of magnesium, selenium, and fiber.Quinoa: A complete protein, rich in fiber and minerals like magnesium and iron.Oats: High in soluble fiber (beta-glucan), which helps lower cholesterol and support heart health.Barley: High in fiber and beneficial for blood sugar control.Millet, Farro, and Bulgur: Nutritious whole grains used in many global cuisines.Storage: Whole grains should be stored in a cool, dry place to prevent spoilage. Some whole grains, like brown rice, may spoil faster due to the oils in the germ, so it's best to store them in airtight containers or in the refrigerator.Gluten-Free Options: For those with gluten sensitivities, grains like quinoa, amaranth, buckwheat, millet, and wild rice are naturally gluten-free and provide excellent nutritional benefits. </div>

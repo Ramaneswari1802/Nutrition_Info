@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Second</title>
+<style>
+/* General page styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f3e6ff; /* Light purple background */
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 250px;
+  height: 100vh; /* Full height */
+  padding-top: 20px;
+  position: fixed; /* Sidebar stays fixed */
+  left: 0;
+  top: 0;
+  box-shadow: 3px 0 10px rgba(171, 71, 188, 0.3);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar ul li:hover {
+  background-color: #6a0dad;
+  cursor: pointer;
+}
+
+.sidebar ul li img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+/* Content area (main section) */
+.main-content {
+  margin-left: 250px; /* Push content next to sidebar */
+  padding: 20px;
+  flex-grow: 1;
+}
+
+/* Header styling */
+.header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 28px;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.header p {
+  font-size: 18px;
+  margin: 5px 0;
+  color: white; /* Lighter text for the header */
+}
+
+/* Center the main heading */
+h1 {
+  text-align: center;
+  color: #ab47bc; /* Medium purple */
+  font-size: 36px;
+  margin-top: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Center the image and reduce space */
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+  border-radius: 15px; /* Rounded corners */
+  box-shadow: 0 6px 12px rgba(171, 71, 188, 0.5); /* Purple shadow */
+  transition: transform 0.3s ease; /* Hover effect */
+}
+
+.center:hover {
+  transform: scale(1.05); /* Zoom effect on hover */
+}
+
+/* Form container centering */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #e6dbff; /* Light purple form background */
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(171, 71, 188, 0.3); /* Purple shadow */
+  margin: 20px auto;
+  width: 50%;
+}
+
+/* Subheading inside form */
+h2 {
+  color: #ab47bc; /* Medium purple */
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Dropdown styling */
+select {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #ab47bc; /* Medium purple border */
+  background-color: #f3e6ff;
+  color: #ab47bc;
+  margin-bottom: 20px;
+}
+
+select:hover {
+  border-color: #ab47bc; /* Border color on hover */
+  background-color: #e6dbff; /* Slightly darker purple on hover */
+}
+
+/* Submit button with thicker color, gradient, and design */
+input[type="button"] {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #ab47bc, #6a0dad); /* Gradient for the button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 10px rgba(171, 71, 188, 0.4); /* Thicker purple shadow */
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+input[type="button"]:hover {
+  background: linear-gradient(135deg, #6a0dad, #ab47bc); /* Reverse gradient on hover */
+  box-shadow: 0 8px 15px rgba(171, 71, 188, 0.6); /* Stronger shadow on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar with grains and cereals-themed icons -->
+<div class="sidebar">
+  <h2 style="color:white">Grains & Cereals Menu</h2>
+  <ul>
+    <li><img src="https://img.icons8.com/color/48/wheat.png" alt="Wheat"> Wheat</li>
+    <li><img src="https://img.icons8.com/color/48/rice.png" alt="Rice"> Rice</li>
+    <li><img src="https://img.icons8.com/color/48/corn.png" alt="Corn"> Corn</li>
+    <li><img src="https://img.icons8.com/color/48/oats.png" alt="Oats"> Oats</li>
+    <li><img src="https://img.icons8.com/color/48/barley.png" alt="Barley"> Barley</li>
+    <li><img src="https://img.icons8.com/color/48/quinoa.png" alt="Quinoa"> Quinoa</li>
+    <li><img src="https://img.icons8.com/color/48/rye.png" alt="Rye"> Rye</li>
+    <li><img src="https://img.icons8.com/color/48/millet.png" alt="Millet"> Millet</li>
+    <li><img src="https://img.icons8.com/color/48/buckwheat.png" alt="Buckwheat"> Buckwheat</li>
+    <li><img src="https://img.icons8.com/color/48/bulgur.png" alt="Bulgur"> Bulgur</li>
+  </ul>
+</div>
+
+<!-- Main content area -->
+<div class="main-content">
+  <div class="header">
+    <h1 style="color:white">Grains & Cereals World</h1>
+    <p>Explore and choose your grain or cereal to know the nutrition info</p>
+  </div>
+
+  <h1>GRAINS & CEREALS</h1>
+  <img src="https://thumbs.dreamstime.com/z/bowls-various-cereals-kinds-natural-grains-different-types-groats-black-background-healthy-nutrition-food-180844083.jpg" class="center" height=300 width=400/>
+
+  <div class="form-container">
+    <h2>Select a Grain or Cereal Option</h2>
+    <form>
+      <select name="dropdown">
+        <option value="select">Select</option>
+        <option value="wheat">Wheat</option>
+        <option value="rice">Rice</option>
+        <option value="corn">Corn</option>
+        <option value="oats">Oats</option>
+        <option value="barley">Barley</option>
+        <option value="quinoa">Quinoa</option>
+        <option value="rye">Rye</option>
+        <option value="millet">Millet</option>
+        <option value="buckwheat">Buckwheat</option>
+        <option value="bulgur">Bulgur</option>
+      </select>
+      <p></p>
+      <a href="thirdgrains.html">
+        <input type="button" name="submit" value="Submit"/>
+      </a>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

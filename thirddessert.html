@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>check</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* General body styling */
+body {
+  background-color: #eaeaea; /* Light grey background */
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Header styling */
+header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow for header */
+  width: calc(100% - 220px); /* Adjust width to account for sidebar */
+  margin-left: 120px; /* Leave space for the sidebar */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+header h2 {
+  margin: 10px 0 0;
+  font-size: 22px;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 200px;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2); /* Soft shadow for sidebar */
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  background-color: #9c27b0; /* Slightly darker purple on hover */
+}
+
+/* Link styling */
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content styling */
+.main-content {
+  margin-left: 220px; /* Adjust margin to account for the sidebar */
+  padding: 20px;
+  width: calc(100% - 220px);
+}
+
+/* Container for the image */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #ffffff; /* White background for contrast */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+th {
+  background: linear-gradient(135deg, #ab47bc, #d1a3e0); /* Gradient for table header */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ab47bc; /* Medium purple borders */
+}
+
+/* Row colors */
+.rows:nth-child(even) {
+  background-color: #f4f4f4; /* Light grey for even rows */
+}
+
+.rows:nth-child(odd) {
+  background-color: #ffffff; /* White for odd rows */
+}
+
+/* Box design for advantages */
+.advantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Box design for disadvantages */
+.disadvantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background-color: #ffffff; /* White background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Styling for recommendation and additional info */
+.info-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: center;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Title styling above the boxes */
+.box-title {
+  color: #ab47bc; /* Medium purple color */
+  text-align: center; /* Center align text */
+  font-size: 24px; /* Adjust font size as needed */
+  margin: 0 0 10px; /* Margin for spacing */
+}
+
+/* Button styling */
+button {
+  background: #ab47bc; /* Medium purple */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 20px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 30px; /* Rounded button */
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+button:hover {
+  background: #9c27b0; /* Slightly darker purple on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+
+/* Enhanced hover effects on table rows */
+.rows:hover {
+  background-color: #f3e5f5; /* Light purple on hover */
+  transition: background 0.3s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Navigation</h2></br>
+  <ul>
+    <li><a href="first.html">Home</a></li>
+<p></p>
+    <li>About</li>
+<p></p>
+    <li>Nutrition Facts</li>
+<p></p>
+    <li>Advantages</li>
+<p></p>
+    <li>Disadvantages</li>
+<p></p>
+    <li>Recommended Daily Limit</li>
+<p></p>
+    <li>Additional Info</li>
+<br/>
+  </ul>
+</div>
+
+<!-- Main content -->
+<div class="main-content">
+
+  <!-- Header -->
+  <header>
+    <h1>NUTRITIONAL INFO</h1>
+    <h2>Your Dessert Contains The Following Nutrients</h2>
+  </header><br/>
+
+  <!-- Container for the image -->
+  <div class="container">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Desserts.jpg" width="300" height="200" />
+  </div>
+
+  <!-- Table with nutritional info -->
+  <table>
+    <tr>
+      <th>Nutrient</th>
+      <th>Amount</th>
+    </tr>
+    <tr class="rows">
+      <td>Energy</td>
+      <td>200-500kcal</td>
+    </tr>
+    <tr class="rows">
+      <td>Proteins</td>
+      <td>1-5g</td>
+    </tr>
+    <tr class="rows">
+      <td>Vitamins</td>
+      <td>vitamin A,C,B,D</td>
+    </tr>
+    <tr class="rows">
+      <td>Minerals</td>
+      <td>potasium,calcium,magnesium,iron</td>
+    </tr>
+    <tr class="rows">
+      <td>Carbohydrates</td>
+      <td>30-60g</td>
+    </tr>
+    <tr class="rows">
+      <td>Fats</td>
+      <td>5-15g(saturated) 3-10(unsaturated)</td>
+    </tr>
+    <tr class="rows">
+      <td>Additives</td>
+      <td>preservatives,flavor enhancers,colorings,stabilizers</td>
+    </tr>
+  </table>
+
+  <!-- Unique boxes for advantages, disadvantages, etc. -->
+  <h2 class="box-title">Advantages</h2>
+  <div class="advantage-box">
+    <ul>
+Enjoyment and Satisfaction: Desserts provide a sense of pleasure and can be enjoyed as a reward or part of a balanced diet when consumed in moderation.Variety of Ingredients: Fruit-based or nut-based desserts can offer a variety of vitamins, minerals, and healthy fats.Social and Cultural Significance: Desserts are often a part of celebrations, family gatherings, and social events, adding enjoyment and cultural value.Quick Energy Boost: High-sugar desserts provide a quick burst of energy, useful for post-exercise or during long periods of physical activity (although this can lead to a crash).   
+ </ul>
+  </div>
+
+  <h2 class="box-title">Disadvantages</h2>
+  <div class="disadvantage-box">
+    <ul>
+High in Sugars: Most desserts are loaded with added sugars, which can lead to weight gain, increased risk of diabetes, and dental problems.High in Unhealthy Fats: Many desserts are high in saturated fats and sometimes trans fats, which can raise cholesterol levels and contribute to heart disease.High in Calories: Calorie-dense desserts can contribute to weight gain if consumed frequently and in large portions.Low Nutritional Value: Many desserts provide "empty calories," meaning they are high in energy but low in essential nutrients like fiber, vitamins, and minerals.Additives and Preservatives: Processed desserts can contain artificial ingredients and chemicals that may not be beneficial for health over time.         </ul>
+  </div>
+
+  <h2 class="box-title">Recommended Daily Limit</h2>
+  <div class="info-box">
+Calories: It's generally recommended to limit dessert consumption to 100-200 calories per day, especially if trying to maintain or lose weight.Sugars: The World Health Organization (WHO) advises limiting added sugars to 25 grams per day (about 6 teaspoons), including those found in desserts.Fats: Saturated fats should be limited to 10% of daily caloric intake, meaning no more than 16-20 grams of saturated fat per day, depending on total caloric needs.       </div>
+<h2 class="box-title">Additional Info</h2>
+  <div class="info-box">
+Healthier Dessert Alternatives:Opt for fruit-based desserts like baked apples, fruit salads, or frozen yogurt to satisfy sweet cravings while getting essential nutrients.Choose dark chocolate with a higher cocoa content (70% or higher), which contains less sugar and more antioxidants.Consider making homemade desserts where you can control ingredients, like using whole wheat flour, reducing sugar, and using healthy fat alternatives like olive oil or avocados.Incorporate fiber-rich ingredients like oats, chia seeds, or flaxseeds to increase the nutritional value of desserts.Mindful Eating:Enjoy desserts in moderation, and practice mindful eating by savoring each bite to avoid overindulgence.Portion control is key. Serve smaller portions and avoid going back for seconds. </div>

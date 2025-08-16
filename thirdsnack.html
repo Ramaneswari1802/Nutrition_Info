@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>check</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* General body styling */
+body {
+  background-color: #eaeaea; /* Light grey background */
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Header styling */
+header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow for header */
+  width: calc(100% - 220px); /* Adjust width to account for sidebar */
+  margin-left: 120px; /* Leave space for the sidebar */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+header h2 {
+  margin: 10px 0 0;
+  font-size: 22px;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 200px;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2); /* Soft shadow for sidebar */
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  background-color: #9c27b0; /* Slightly darker purple on hover */
+}
+
+/* Link styling */
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content styling */
+.main-content {
+  margin-left: 220px; /* Adjust margin to account for the sidebar */
+  padding: 20px;
+  width: calc(100% - 220px);
+}
+
+/* Container for the image */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #ffffff; /* White background for contrast */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+th {
+  background: linear-gradient(135deg, #ab47bc, #d1a3e0); /* Gradient for table header */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ab47bc; /* Medium purple borders */
+}
+
+/* Row colors */
+.rows:nth-child(even) {
+  background-color: #f4f4f4; /* Light grey for even rows */
+}
+
+.rows:nth-child(odd) {
+  background-color: #ffffff; /* White for odd rows */
+}
+
+/* Box design for advantages */
+.advantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Box design for disadvantages */
+.disadvantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background-color: #ffffff; /* White background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Styling for recommendation and additional info */
+.info-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: center;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Title styling above the boxes */
+.box-title {
+  color: #ab47bc; /* Medium purple color */
+  text-align: center; /* Center align text */
+  font-size: 24px; /* Adjust font size as needed */
+  margin: 0 0 10px; /* Margin for spacing */
+}
+
+/* Button styling */
+button {
+  background: #ab47bc; /* Medium purple */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 20px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 30px; /* Rounded button */
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+button:hover {
+  background: #9c27b0; /* Slightly darker purple on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+
+/* Enhanced hover effects on table rows */
+.rows:hover {
+  background-color: #f3e5f5; /* Light purple on hover */
+  transition: background 0.3s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Navigation</h2></br>
+  <ul>
+    <li><a href="first.html">Home</a></li>
+<p></p>
+    <li>About</li>
+<p></p>
+    <li>Nutrition Facts</li>
+<p></p>
+    <li>Advantages</li>
+<p></p>
+    <li>Disadvantages</li>
+<p></p>
+    <li>Recommended Daily Limit</li>
+<p></p>
+    <li>Additional Info</li>
+<br/>
+  </ul>
+</div>
+
+<!-- Main content -->
+<div class="main-content">
+
+  <!-- Header -->
+  <header>
+    <h1>NUTRITIONAL INFO</h1>
+    <h2>Your Snack Contains The Following Nutrients</h2>
+  </header><br/>
+
+  <!-- Container for the image -->
+  <div class="container">
+    <img src="https://www.healthzap.co/wp-content/uploads/2018/08/1801wUnhealthySnacks.jpg" width="300" height="200" />
+  </div>
+
+  <!-- Table with nutritional info -->
+  <table>
+    <tr>
+      <th>Nutrient</th>
+      <th>Amount</th>
+    </tr>
+    <tr class="rows">
+      <td>Energy</td>
+      <td>300 40 kcal</td>
+    </tr>
+    <tr class="rows">
+      <td>Proteins</td>
+      <td>5-10g</td>
+    </tr>
+    <tr class="rows">
+      <td>Vitamins</td>
+      <td>vitamin C,a,B</td>
+    </tr>
+    <tr class="rows">
+      <td>Minerals</td>
+      <td>sodium,calcium,iron</td>
+    </tr>
+    <tr class="rows">
+      <td>Carbohydrates</td>
+      <td>30g</td>
+    </tr>
+    <tr class="rows">
+      <td>Fats</td>
+      <td>10g</td>
+    </tr>
+    <tr class="rows">
+      <td>Additives</td>
+      <td>preservatives,flavor enhancers,colorings,sweeteners</td>
+    </tr>
+  </table>
+
+  <!-- Unique boxes for advantages, disadvantages, etc. -->
+  <h2 class="box-title">Advantages</h2>
+  <div class="advantage-box">
+    <ul>
+Convenient: Snacks are easy to eat on the go and help stave off hunger between meals.Boost Energy: A good snack can provide a quick source of energy, especially before or after physical activity.Variety: Snacks can be tailored to specific nutritional needs (e.g., high-protein for muscle recovery, low-calorie for weight management).Nutrient-Dense Options: Some snacks, like nuts, yogurt, and fruits, are packed with essential nutrients.    </ul>
+  </div>
+
+  <h2 class="box-title">Disadvantages</h2>
+  <div class="disadvantage-box">
+    <ul>
+High in Unhealthy Fats: Processed snacks are often high in saturated and trans fats, which can increase cholesterol levels.Excess Sugar: Many snacks, especially sweet ones, contain added sugars that contribute to weight gain, diabetes, and dental issues.High Sodium: Processed snacks tend to be high in sodium, which can contribute to high blood pressure and heart problems.Empty Calories: Many snacks provide little nutritional value, consisting mostly of refined carbs, sugars, and fats with few vitamins or minerals.Additives: Processed snacks can have unhealthy additives like preservatives, artificial flavors, and colors, which may have adverse health effects over time.         </ul>
+  </div>
+
+  <h2 class="box-title">Recommended Daily Limit</h2>
+  <div class="info-box">
+Calories: It’s best to keep snacks between 100-200 calories to avoid excessive calorie intake.Sugars: Limit added sugars to no more than 25-35 grams per day from all sources, including snacks.Sodium: Aim to keep snack sodium levels below 200 mg per serving and limit total daily sodium to 2,300 mg.Fat: Opt for snacks with no more than 5-10 grams of total fat, focusing on unsaturated fats.
+       </div>
+<h2 class="box-title">Additional Info</h2>
+  <div class="info-box">
+Healthy Snacking Tips:Choose whole, unprocessed snacks like fresh fruits, vegetables, nuts, seeds, and yogurt.Opt for whole grain snacks like whole grain crackers, oatmeal, or popcorn.Combine protein and fiber-rich foods (e.g., apple slices with peanut butter) for longer-lasting energy.Limit processed snacks like chips, cookies, and candy that are high in unhealthy fats, sugars, and sodium.Mindful Snacking:Portion control is important to avoid overeating. Use small containers or pre-portioned snacks.Eat slowly and pay attention to hunger cues to avoid mindless snacking.  </div>

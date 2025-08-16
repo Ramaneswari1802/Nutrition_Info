@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/ac42c3b1f7.js" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<title>first</title>
+<style>
+    body {
+        font-family: 'Verdana', sans-serif;
+        background-color: #f3e5f5; /* Very light purple background */
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        text-align: center;
+        background-color: #ab47bc; /* Medium purple header */
+        color: #ffffff; /* White text */
+        padding: 15px;
+        font-size: 24px; /* Smaller header size */
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Header shadow */
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        margin: 50px auto;
+        padding: 0;
+        width: 85%;
+        gap: 20px; /* Space between image boxes */
+    }
+
+    .box {
+        position: relative;
+        width: 22%; /* Four items per row */
+        border-radius: 10px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        background-color: #ffffff; /* White background for each image */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+    }
+
+    .box img {
+        display: block;
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px 10px 0 0;
+    }
+
+    .box .title {
+        padding: 15px;
+        font-size: 18px;
+        font-weight: bold;
+        text-align: center;
+        background-color: #8e24aa; /* Darker purple background */
+        color: #ffffff; /* White text */
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .box:hover {
+        transform: translateY(-10px); /* Lift the box slightly */
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3); /* More pronounced shadow */
+    }
+
+    .box:hover .title {
+        background-color: #6a1b9a; /* Even darker purple on hover */
+    }
+.new-box{
+text-align:center;
+}
+
+    .box .overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent dark overlay */
+        color: white;
+        text-align: center;
+        padding: 10px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .box:hover .overlay {
+        opacity: 1; /* Overlay becomes visible on hover */
+    }
+.line{
+width:90px
+}
+.head-text{
+	margin-left:350px;
+
+}
+.icon{
+margin-left:50px;
+}
+.head{
+display:flex;
+
+
+}
+    footer {
+        text-align: center;
+        background-color: #ab47bc; /* Medium purple footer */
+        color: #ffffff; /* White text */
+        padding: 15px 0;
+        margin-top: 50px;
+        font-size: 16px;
+        box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2); /* Footer shadow */
+    }
+
+    /* Responsive adjustments */
+    @media screen and (max-width: 768px) {
+        .box {
+            width: 45%; /* Two items per row on smaller screens */
+        }
+    }
+
+    @media screen and (max-width: 480px) {
+        .box {
+            width: 100%; /* Full width on very small screens */
+        }
+    }
+
+</style>
+</head>
+<body>
+
+<header class="head"> 
+
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-justify icon" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M2 12.5a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5m0-3a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5m0-3a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5m0-3a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5"/>
+</svg>
+	
+	<div class="head-text">
+  <h3>NUTRITION INFORMATION</h3>
+<h6>To Eat Is A Necessity,But To Eat Intelligently Is An Art</h6> 
+</div>
+</header>
+
+<div class="new-box">
+ <img src="https://websterapartments.org/wp-content/uploads/2015/03/nutrition-image.png" alt="Nutrition Image">
+</div>
+<!-- Image gallery container -->
+<div class="container">
+    <div class="box">
+  <a href="secondfruits.html"<img src="https://www.hdwallpapersfreedownload.com/uploads/large/fruits/gorgeous-mix-fresh-fruits-hd.jpg" alt="Fruits"/><img src="https://www.hdwallpapersfreedownload.com/uploads/large/fruits/gorgeous-mix-fresh-fruits-hd.jpg" alt="Fruits"/></a>
+        <div class="title">Fruites</div>
+        
+    </div>
+    <div class="box">
+    <a href="secondvegetables.html"<img src="https://content.kens5.com/photo/2017/10/22/vegetables_1508727313637_11456014_ver1.0.jpg" alt="Vegetables"/><img src="https://content.kens5.com/photo/2017/10/22/vegetables_1508727313637_11456014_ver1.0.jpg" alt="Vegetables"/></a>
+        <div class="title">Vegetables</div>
+        
+    </div>
+    <div class="box">
+   <a href="secondsnacks.html" <img src="https://www.healthzap.co/wp-content/uploads/2018/08/1801wUnhealthySnacks.jpg" alt="Snacks"><img src="https://www.healthzap.co/wp-content/uploads/2018/08/1801wUnhealthySnacks.jpg" alt="Snacks"></a>
+        <div class="title">snacks</div>
+            </div>
+    <div class="box">
+ <a href="secondmaindish.html" <img src="https://www.thespruceeats.com/thmb/74IdJqu6XjT-hE2Ju6yM74R7fZA=/2120x1414/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-900917010-5a5f94eeec2f6400378b75ee.jpg" alt="maindishes"><img src="https://www.thespruceeats.com/thmb/74IdJqu6XjT-hE2Ju6yM74R7fZA=/2120x1414/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-900917010-5a5f94eeec2f6400378b75ee.jpg" alt="maindishes"></a>
+        <div class="title">Main Dishes</div>
+        
+    </div>
+
+    <!-- Additional Images -->
+    <div class="box">
+  <a href="seconddessert.html"<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Desserts.jpg" alt="Desserts"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Desserts.jpg" alt="Desserts">
+</a>
+        <div class="title">Desserts</div>
+       
+    </div>
+    <div class="box">
+  <a href="secondbeverage.html"<img src="https://wallpapercave.com/wp/wp7137238.jpg" alt="beverege"><img src="https://wallpapercave.com/wp/wp7137238.jpg" alt="beverege">
+</a>
+        <div class="title">Beverages</div>
+            </div>
+    <div class="box">
+   <a href="secondgrains.html"<img src="https://thumbs.dreamstime.com/z/bowls-various-cereals-kinds-natural-grains-different-types-groats-black-background-healthy-nutrition-food-180844083.jpg" alt="grainsandcereals"><img src="https://thumbs.dreamstime.com/z/bowls-various-cereals-kinds-natural-grains-different-types-groats-black-background-healthy-nutrition-food-180844083.jpg" alt="grainsandcereals">
+</a>
+        <div class="title">Grains and Cereals</div>
+            </div>
+    <div class="box"> 
+        <a href="seconddairyproducts.html"<img src="https://cdn-prod.medicalnewstoday.com/content/images/articles/323/323073/dairy-products.jpg" alt="dairyproducts"><img src="https://cdn-prod.medicalnewstoday.com/content/images/articles/323/323073/dairy-products.jpg" alt="dairyproducts">
+</a>
+        <div class="title">Dairy Products</div>
+            </div>
+
+    <!-- More Images -->
+    <div class="box">
+ <a href="secondmeatandpoultry.html"<img src="https://www.tastingtable.com/img/gallery/the-best-cuts-of-chicken-ranked/l-intro-1659739353.jpg" alt="meatandpoultry"><img src="https://www.tastingtable.com/img/gallery/the-best-cuts-of-chicken-ranked/l-intro-1659739353.jpg" alt="meatandpoultry">
+</a>
+
+        <div class="title">Meat and Poultry</div>
+            </div>
+    <div class="box">
+       
+ <a href="secondseafood.html"<img src="https://wallpapercave.com/wp/wp1912368.jpg" alt="seafood"><img src="https://wallpapercave.com/wp/wp1912368.jpg" alt="seafood"></a>
+<div class="title">Sea Food</div>
+            </div>
+    <div class="box">
+    <a href="secondbreadandpasteries.html"<img src="https://www.mashed.com/img/gallery/the-best-bakery-in-every-state/l-intro-1601499029.jpg" alt="breadandpasteries"><img src="https://www.mashed.com/img/gallery/the-best-bakery-in-every-state/l-intro-1601499029.jpg" alt="breadandpasteries"></a>
+<div class="title">Bread and Pasteries</div>
+
+                    </div>
+    <div class="box">
+     <a href="secondfastfood.html"<img src="https://wallpapercave.com/wp/wp1929444.jpg" alt="fastfood"><img src="https://wallpapercave.com/wp/wp1929444.jpg" alt="fastfood"></a>
+        <div class="title">Fast Food</div>
+
+    </div>
+
+    <!-- Final Set of Images -->
+    <div class="box">
+    <a href="secondsidedish.html"<img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/thanksgiving-side-dishes-butternut-squash-1532623801.jpg?crop=1.00xw:0.937xh;0,0.0626xh&resize=768:" alt="sidedishes"><img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/thanksgiving-side-dishes-butternut-squash-1532623801.jpg?crop=1.00xw:0.937xh;0,0.0626xh&resize=768:" alt="sidedishes"></a>
+        <div class="title">Side Dishes</div>
+            </div>
+    <div class="box">
+   <a href="secondSoupsandStews.html"<img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/vegetable-beef-stew-vertical-jpg-1529365734.jpg?crop=1xw:1xh;center,top&resize=768:" alt="SoupsandStews"><img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/vegetable-beef-stew-vertical-jpg-1529365734.jpg?crop=1xw:1xh;center,top&resize=768:" alt="SoupsandStews">
+</a>
+        <div class="title">Soups and Stews</div>
+        
+    </div>
+    <div class="box">
+   <a href="secondfrozenfood.html"<img src="https://staticfanpage.akamaized.net/wp-content/uploads/sites/22/2018/07/frozen-food.jpg" alt="frozenfood"><img src="https://staticfanpage.akamaized.net/wp-content/uploads/sites/22/2018/07/frozen-food.jpg" alt="frozenfood">
+</a>
+        <div class="title">Frozen Foods</div>
+        
+    </div>
+    <div class="box">
+   <a href="secondherbsandspices.html"<img src="https://www.farmersalmanac.com/wp-content/uploads/2020/11/spices-that-heal.jpg" alt="herbsandspices"><img src="https://www.farmersalmanac.com/wp-content/uploads/2020/11/spices-that-heal.jpg" alt="herbsandspices">
+</a>
+<div class="title">Herbs and Spices</div>
+        </div>

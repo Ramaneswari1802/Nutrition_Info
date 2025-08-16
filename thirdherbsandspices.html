@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>check</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* General body styling */
+body {
+  background-color: #eaeaea; /* Light grey background */
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+/* Header styling */
+header {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow for header */
+  width: calc(100% - 220px); /* Adjust width to account for sidebar */
+  margin-left: 120px; /* Leave space for the sidebar */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+header h2 {
+  margin: 10px 0 0;
+  font-size: 22px;
+}
+
+/* Sidebar styling */
+.sidebar {
+  background-color: #ab47bc; /* Medium purple */
+  color: white;
+  width: 200px;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2); /* Soft shadow for sidebar */
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  background-color: #9c27b0; /* Slightly darker purple on hover */
+}
+
+/* Link styling */
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content styling */
+.main-content {
+  margin-left: 220px; /* Adjust margin to account for the sidebar */
+  padding: 20px;
+  width: calc(100% - 220px);
+}
+
+/* Container for the image */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #ffffff; /* White background for contrast */
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+th {
+  background: linear-gradient(135deg, #ab47bc, #d1a3e0); /* Gradient for table header */
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+td {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ab47bc; /* Medium purple borders */
+}
+
+/* Row colors */
+.rows:nth-child(even) {
+  background-color: #f4f4f4; /* Light grey for even rows */
+}
+
+.rows:nth-child(odd) {
+  background-color: #ffffff; /* White for odd rows */
+}
+
+/* Box design for advantages */
+.advantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Box design for disadvantages */
+.disadvantage-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background-color: #ffffff; /* White background */
+  padding: 20px;
+  text-align: left;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Styling for recommendation and additional info */
+.info-box {
+  border: 2px solid #ab47bc; /* Medium purple border */
+  border-radius: 12px;
+  background: #f3e5f5; /* Light purple background */
+  padding: 20px;
+  text-align: center;
+  width: 60%;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Soft shadow */
+  font-size: 16px;
+  color: #ab47bc; /* Medium purple text */
+  border-left: 10px solid #ab47bc; /* Colored left border */
+}
+
+/* Title styling above the boxes */
+.box-title {
+  color: #ab47bc; /* Medium purple color */
+  text-align: center; /* Center align text */
+  font-size: 24px; /* Adjust font size as needed */
+  margin: 0 0 10px; /* Margin for spacing */
+}
+
+/* Button styling */
+button {
+  background: #ab47bc; /* Medium purple */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 20px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 30px; /* Rounded button */
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Soft shadow */
+}
+
+button:hover {
+  background: #9c27b0; /* Slightly darker purple on hover */
+  transform: scale(1.05); /* Slight grow on hover */
+}
+
+/* Enhanced hover effects on table rows */
+.rows:hover {
+  background-color: #f3e5f5; /* Light purple on hover */
+  transition: background 0.3s ease;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>Navigation</h2></br>
+  <ul>
+    <li><a href="first.html">Home</a></li>
+<p></p>
+    <li>About</li>
+<p></p>
+    <li>Nutrition Facts</li>
+<p></p>
+    <li>Advantages</li>
+<p></p>
+    <li>Disadvantages</li>
+<p></p>
+    <li>Recommended Daily Limit</li>
+<p></p>
+    <li>Additional Info</li>
+<br/>
+  </ul>
+</div>
+
+<!-- Main content -->
+<div class="main-content">
+
+  <!-- Header -->
+  <header>
+    <h1>NUTRITIONAL INFO</h1>
+    <h2>Your Herbs and Spices Contains The Following Nutrients</h2>
+  </header><br/>
+
+  <!-- Container for the image -->
+  <div class="container">
+    <img src="https://www.farmersalmanac.com/wp-content/uploads/2020/11/spices-that-heal.jpg" alt="Fireworks Image" width="300" height="200" />
+  </div>
+
+  <!-- Table with nutritional info -->
+  <table>
+    <tr>
+      <th>Nutrient</th>
+      <th>Amount</th>
+    </tr>
+    <tr class="rows">
+      <td>Energy</td>
+      <td>5-10kcal</td>
+    </tr>
+    <tr class="rows">
+      <td>Proteins</td>
+      <td>less than 1g</td>
+    </tr>
+    <tr class="rows">
+      <td>Vitamins</td>
+      <td>vitamin K,C,A,E</td>
+    </tr>
+    <tr class="rows">
+      <td>Minerals</td>
+      <td>sodium,calcium,zinc,iron,megnisium</td>
+    </tr>
+    <tr class="rows">
+      <td>Carbohydrates</td>
+      <td>1-2g</td>
+    </tr>
+    <tr class="rows">
+      <td>Fats</td>
+      <td>none</td>
+    </tr>
+    <tr class="rows">
+      <td>Additives</td>
+      <td>preservatives,artificial colors</td>
+    </tr>
+  </table>
+
+  <!-- Unique boxes for advantages, disadvantages, etc. -->
+  <h2 class="box-title">Advantages</h2>
+  <div class="advantage-box">
+    <ul>
+Rich in Antioxidants: Many herbs and spices, like turmeric, rosemary, and cinnamon, are loaded with antioxidants that help combat oxidative stress in the body.Anti-inflammatory Properties: Spices like turmeric, ginger, and garlic have anti-inflammatory effects that can support overall health.Flavor Enhancement: Herbs and spices provide intense flavor to foods, reducing the need for excessive salt or fat in cooking.Digestive Benefits: Herbs like mint and ginger can aid digestion and reduce symptoms of bloating or indigestion.Medicinal Uses: Herbs and spices have been used in traditional medicine for centuries. For example, ginger is used to relieve nausea, and turmeric is used for joint pain.Low in Calories: They enhance taste without adding significant calories, making them ideal for low-calorie diets. </ul>
+  </div>
+
+  <h2 class="box-title">Disadvantages</h2>
+  <div class="disadvantage-box">
+    <ul>
+Allergic Reactions: Some people may be allergic to certain herbs and spices (e.g., cumin, coriander).Excess Consumption: In large amounts, certain spices like cayenne pepper or nutmeg can cause adverse effects such as digestive discomfort or even toxicity (e.g., nutmeg in high doses can have psychoactive effects).Potential Interactions: Some herbs and spices (e.g., turmeric and garlic) may interact with medications like blood thinners.Sodium in Blends: Pre-made spice mixes or herb blends may contain added salt, which can contribute to excess sodium intake if not monitored..</ul>
+  </div>
+
+  <h2 class="box-title">Recommended Daily Limit</h2>
+  <div class="info-box">
+Daily Consumption: Since herbs and spices are generally consumed in small quantities, there is no strict limit for most. However, moderation is key for strong spices like cayenne pepper or garlic.Medicinal Use: If using certain spices like turmeric or ginger for their medicinal properties, it’s best to follow recommendations based on the purpose (e.g., ~1-2 teaspoons of turmeric daily for anti-inflammatory benefits).      </div>
+<h2 class="box-title">Additional Info</h2>
+  <div class="info-box">
+Health Benefits of Specific Herbs and Spices:Turmeric: Contains curcumin, a powerful anti-inflammatory and antioxidant compound. It may help with joint pain and inflammation.Ginger: Known for its ability to relieve nausea, improve digestion, and reduce inflammation.Garlic: May help lower cholesterol levels, support heart health, and has antibacterial properties.Cinnamon: Can help regulate blood sugar levels and has antioxidant properties.Parsley: High in vitamin K, which supports bone health, and vitamin C, which boosts the immune system.Storage Tips:Fresh Herbs: Store in the refrigerator for short-term use, or freeze them in ice cube trays with olive oil for longer storage.Dried Herbs and Spices: Keep in a cool, dry place away from direct sunlight. Use within 1-2 years for optimal flavor and potency.Using Herbs and Spices in Cooking:Fresh Herbs: Add at the end of cooking for a burst of flavor, as cooking can reduce their potency.Dried Herbs/Spices: Add at the beginning or middle of cooking to allow the flavors to develop fully.Herb and Spice Blends: Create your own blends (e.g., curry powder, Italian seasoning) to avoid added salts or preservatives found in store-bought mixes. </div>
